@@ -1,0 +1,1 @@
+{"name":"redline-multiplayer","version":"1.0.0","private":true,"scripts":{"start":"node server.cjs"},"dependencies":{"ws":"^8.23.1"}}
